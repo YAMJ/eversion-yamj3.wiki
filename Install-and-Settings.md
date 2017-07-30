@@ -47,7 +47,8 @@ e) add a new paramter which allow eversion to call title , title_sort, title_ori
 	with title_sort parameter "the walking dead" will be found under W
 	with title_original parameter "the walking dead" will be found under T
 	
-	this independant of the [:originaltitle:] or [:sorttitle:] used in the eskin , which is used to display title, title_sort, title_original and doesn't chnage the sort option used in eversion_yamj3
+	this independant of the :originaltitle: or :sorttitle: used in the eskin , which is used to display title, title_sort, title_original and doesn't change the sort option used in eversion_yamj3
+
 f) add new value to select the number of days for new TV and movie, movie only, TV only 
 	<yamj3newdaysvideo>80</yamj3newdaysvideo>
 	this value to select the number of days for new TV and movie
@@ -55,8 +56,10 @@ f) add new value to select the number of days for new TV and movie, movie only, 
 	this value to select the number of days for new movies, this value overwrite the newdaysvideo only for movie search 
 	<yamj3newdaystv>80</yamj3newdaystv>
 	this value to select the number of days for new TV, this value overwrite the newdaysvideo only for TV search 
+
 g) add this value to display photo on detail page, true = display, false = no display , default = true
 	<yamj3displayphoto>true</yamj3displayphoto>
+
 h) add this value to limit the amount of people on detail page, -1 no limit, xx = number is the max number of people fetched, default is -1 ,no limit
 	<yamj3maxpeople>-1</yamj3maxpeople>
 
